@@ -1,3 +1,5 @@
-# Compile-time errors
+Here are some questions and answers from the user list.
 
-# Runtime errors
+## Compile-time errors
+
+## Runtime errors
