@@ -1,6 +1,10 @@
 ## PPLIST
 
-PPLIST can be used to specify pre-configured build options.  Below are descriptions of some of the `PPLIST` options.
+PPLIST can be used to specify pre-configured build options.  They are set as a space-separated list in `makenek`, e.g.:
+```
+PPLIST="OPT1 OPT2 OPT3"
+```
+Below are descriptions of some of the `PPLIST` options.
 
 ### XSMM
 
@@ -17,3 +21,7 @@ mv libxsmm-1.4.3/ libxsmm
 cd libxsmm
 make
 ```
+
+### BGQ
+
+When `BGQ` is in `PPLIST`, `mxm` calls of certain sizes are implemented IBM's [QPX intrinsics](https://www.alcf.anl.gov/user-guides/ibm-references#qpx-vector-instruction-set-architecture), significantly improving performance.  When running on the BlueGene/Q architecture, e.g. [Mira](https://www.alcf.anl.gov/mira), this option should always be used.
