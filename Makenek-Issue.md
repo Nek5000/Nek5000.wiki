@@ -1,3 +1,5 @@
+Q: Error when compiling nek (obj drive2.o)
+
 The following error was encountered when using compiling Nek with a new installation of the code:
 
 obj/drive2.o: In function `plan3_vol_':
