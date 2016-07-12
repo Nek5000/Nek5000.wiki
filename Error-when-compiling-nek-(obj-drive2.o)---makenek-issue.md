@@ -19,10 +19,10 @@ BREAK:
 
 This error occurs due to Fortran 77 allowing static allocations only. This can be fixed by finding the following line in the makenek script,
 
-# Fortran compiler
+'# Fortran compiler
 F77="mpif77"
 
 And adding -mcmodel=medium inside the "" such as:
 
-# Fortran compiler
+'# Fortran compiler
 F77="mpif77 -mcmodel=medium"
