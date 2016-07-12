@@ -6,6 +6,6 @@ Here are some questions and answers from the user list.
 
 ## Compile-time errors
 
-[Makenek Error](https://github.com/Nek5000/Nek5000/wiki/Makenek-Issue)
+[Q: How to fix this specific Makenek Error?](https://github.com/Nek5000/Nek5000/wiki/Makenek-Issue)
 
 ## Runtime errors
