@@ -28,3 +28,9 @@ And adding -mcmodel=medium inside the "" such as:
 
 '# Fortran compiler
 F77="mpif77 -mcmodel=medium"
+
+
+
+# NOTE:
+
+This occurred with using the rea file and not a re2/rea file combination.
