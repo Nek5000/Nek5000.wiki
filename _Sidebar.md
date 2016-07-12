@@ -1,4 +1,4 @@
  * [[Build-options]]
  * [[FAQ]]
-   * [[Q:-What-is-the-full-"flow-path"-to-applying-boundary-conditions]]
+   * [Inhomogeneous boundaries](How-to-apply-an-inhomogeneous-boundary-condition)
    * [Turbulence Model](How-to-pick-a-turbulence-model)
