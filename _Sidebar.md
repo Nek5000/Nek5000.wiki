@@ -4,3 +4,4 @@
    * [Turbulence Model](How-to-pick-a-turbulence-model)
    * [Relocation Issue](https://github.com/Nek5000/Nek5000/wiki/Relocation-Issue)
    * [Nondimensionalization and How to Implement it?](https://github.com/Nek5000/Nek5000/wiki/Nondimensionalization-and-how-to-implement-it-properly%3F)
+   * [Prenek or Pretex](https://github.com/Nek5000/Nek5000/wiki/Prenek-or-Pretex)
