@@ -29,7 +29,7 @@ And adding -mcmodel=medium inside the "" such as:
 '# Fortran compiler
 F77="mpif77 -mcmodel=medium"
 
-
+Then using the command "makenek clean" and trying to recompiling.
 
 # NOTE:
 
