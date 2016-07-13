@@ -31,3 +31,6 @@ F77="mpif77 -mcmodel=medium"
 ```
 
 Then using the command `makenek clean` and trying to recompiling.
+
+Reference:
+1. https://software.intel.com/en-us/node/579558
