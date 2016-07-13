@@ -1,7 +1,7 @@
-Q: Error when compiling nek (obj drive2.o)
+Q: How do I resolve a `relocation truncated` error when running `makenek`
 
 The following error was encountered when using compiling Nek with a new installation of the code:
-
+```
 obj/drive2.o: In function `plan3_vol_':
 1612 drive2.f:(.text+0x32a9): relocation truncated to fit: R_X86_64_32 against symbol `scrns_' defined in COMMON section in obj/convect.o
 1613 drive2.f:(.text+0x32c1): relocation truncated to fit: R_X86_64_32 against symbol `scrns_' defined in COMMON section in obj/convect.o
@@ -16,21 +16,18 @@ obj/drive2.o: In function `plan3_vol_':
 1622 drive2.f:(.text+0x3360): additional relocation overflows omitted from the output
 1623 collect2: ld returned 1 exit status
 1624 make: *** [nek5000] Error 1
-
-BREAK:
+```
 
 This error occurs due to Fortran 77 allowing static allocations only. This can be fixed by finding the following line in the makenek script,
-
-'# Fortran compiler
+```
+# Fortran compiler
 F77="mpif77"
+```
 
-And adding -mcmodel=medium inside the "" such as:
-
-'# Fortran compiler
+And adding `-mcmodel=medium` inside the quotes, e.g.:
+```
+# Fortran compiler
 F77="mpif77 -mcmodel=medium"
+```
 
-Then using the command "makenek clean" and trying to recompiling.
-
-# NOTE:
-
-This occurred with using the rea file and not a re2/rea file combination.
+Then using the command `makenek clean` and trying to recompiling.
