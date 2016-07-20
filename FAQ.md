@@ -15,3 +15,5 @@ Here are some questions and answers from the user list.
 [Q: How to fix this specific Makenek Error?](https://github.com/Nek5000/Nek5000/wiki/Makenek-Issue)
 
 ## Runtime errors
+
+[Q: How to determine if backflow is an issue at an "O " boundary?](https://github.com/Nek5000/Nek5000/wiki/Backflow-at-Outlet)
