@@ -1,1 +1,3 @@
 How to determine if backflow is an issue at an "O  " boundary?
+
+Does anyone have extensive experience with the turbulent outflow "condition" created using an "O" outlet boundary and adding in the accelerate_div routine from the turbJet example? It seems to work very easily, but the provided code doesn't have any real documentation or commentary to determine the appropriate (and inappropriate) application of it.
