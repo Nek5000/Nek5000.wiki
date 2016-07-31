@@ -56,7 +56,7 @@ When development on the issue is complete, push the changes to your remote repo
 $ git push origin issue-tbd
 ```
 
-Then go to GitHub webpage and create a pull request for you new changes.
+Then go to GitHub webpage and create a pull request for your changes.
 
 You can delete a branch on your local filesystem with
 
