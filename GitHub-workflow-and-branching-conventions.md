@@ -38,14 +38,14 @@ When starting on an issue, make sure to start with the latest codebase of the up
 $ git remote add upstream https://github.com/Nek5000/Nek5000.git
 $ git fetch upstream
 $ git checkout develop
-$ git merge upstream/develop                          // merges changes into your feature branch
+$ git merge upstream/develop 
 ```
 
 If the issue does not exist yet, create it on GitHub. Then create the branch locally and push to your repo on GitHub. A issue branch should always be 'publicly' available and the `id` in the branch name should match the `issue id`, so that others can see what is being worked on. 
 
 ```
-$ git checkout -b issue-tbd master                    // creates a local branch for the issue #38
-$ git push origin issue-tbd                           // push the issue branch to your remote repo
+$ git checkout -b issue-tbd master               
+$ git push origin issue-tbd              
 ```
 
 Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to the original (upstream) `develop` hould be merged back into your issue branch.
