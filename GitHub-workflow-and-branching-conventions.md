@@ -5,9 +5,9 @@ The main repository will always hold two evergreen branches:
 * `develop`
 * `master`
 
-The main branch should be considered `origin/develop` and will be the main branch where the source code of `HEAD` always reflects a state with the latest delivered development changes for the next release. As a developer, you will you be branching and merging from `develop`.
+The main branch should be considered `develop` and will be the main branch where the source code of `HEAD` always reflects a state with the latest delivered development changes for the next release. As a developer, you will you be branching and merging from `develop`.
 
-Consider `origin/master` to always represent the latest code deployed to production. During day to day development, the `master` branch will not be interacted with.
+Consider `master` to always represent the latest code deployed to production. During day to day development, the `master` branch will not be interacted with.
 
 When the source code in the `develop` branch is stable and has been deployed, all of the changes will be merged into `master` and tagged with a release number. *How this is done in detail will be discussed later.*
 
