@@ -21,7 +21,7 @@ During the lifespan of the issue development, you should watch the `develop` bra
 
 * Must branch from: `develop`
 * Must merge back into: `develop`
-* Naming conversion: `issue-<id>`
+* Naming convention: `issue-<id>`
 
 #### Working with a feature branch
 Go to the Nek5000 repository on GitHub and hit 'Fork'. Now you've got your own version! Go to the page, get the ssh: url from the box at the top and then
