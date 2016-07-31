@@ -52,6 +52,8 @@ $ git checkout -b feature-id master                 // creates a local branch fo
 $ git push origin feature-id                        // makes the new feature remotely available
 ```
 
+Next is your part. Hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it.
+
 Periodically, changes made to `develop` (if any) should be merged back into your feature branch.
 
 ```
