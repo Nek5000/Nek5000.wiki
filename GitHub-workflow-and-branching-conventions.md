@@ -31,30 +31,32 @@ During the lifespan of the feature development, the lead should watch the `devel
 
 * Must branch from: `develop`
 * Must merge back into: `develop`
-* Branch naming convention: `feature-<tbd number>`
 
 #### Working with a feature branch
-Here's the fun part! Go to the Nek5000 repository on GitHub and hit 'Fork'. Now you've got your own version! Go to the page, get the ssh: url from the box at the top and then
+Go to the Nek5000 repository on GitHub and hit 'Fork'. Now you've got your own version! Go to the page, get the ssh: url from the box at the top and then
 
 ```
 $ git clone **your ssh/git url**
 ```
 
-to your local machine. You have the code on your local machine now. In your GitHub fork, you need to keep your develop branch clean, by clean I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
+go get the code on your local machine. Note, in your GitHub fork, you need to keep your develop branch clean, by clean I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
 
-If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A feature branch should always be 'publicly' available and the name should be descriptive, so that others can see what is being worked on. 
+If the branch does not exist yet, create the branch locally and then push to GitHub. A feature branch should always be 'publicly' available and the name should be descriptive, so that others can see what is being worked on. 
 
 ```
 $ git checkout -b feature-foo master                 // creates a local branch for the new feature
 $ git push origin feature-foo                        // makes the new feature remotely available
 ```
 
-Next is your part. Hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it.
+Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it.
 
-Periodically, changes made to `develop` (if any) should be merged back into your feature branch.
+Periodically, changes made to the official Nek5000 `develop` (if any) should be merged back into your feature branch.
 
 ```
-$ git merge develop                                 // merges changes from master into feature branch
+$ git remote add upstream https://github.com/Nek5000/Nek5000.git
+$ git fetch upstream
+$ git checkout feature-foo
+$ git merge upstream/develop                          // merges changes into your feature branch
 ```
 
 When development on the feature is complete, push the changes to your remote
