@@ -30,7 +30,7 @@ Go to the Nek5000 repository on GitHub and hit 'Fork'. Now you've got your own v
 $ git clone **your ssh/git url**
 ```
 
-go get the code on your local machine. Note, in your GitHub fork, you need to keep your develop branch clean, by clean I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
+to get the code on your local machine. Note, in your GitHub fork, you need to keep your develop branch clean, by clean I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
 
 When starting on an issue, make sure to start with the latest codebase of the upstream `develop`. This reduces complications of dealing with out-of-date code and reduces the changes of merge issues. 
 
