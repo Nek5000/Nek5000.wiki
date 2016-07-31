@@ -50,7 +50,7 @@ $ git push origin feature-foo                        // makes the new feature re
 
 Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it.
 
-Periodically, changes made to the official Nek5000 `develop` (if any) should be merged back into your feature branch.
+Periodically, changes made to the original (upstream) `develop` hould be merged back into your feature branch.
 
 ```
 $ git remote add upstream https://github.com/Nek5000/Nek5000.git
