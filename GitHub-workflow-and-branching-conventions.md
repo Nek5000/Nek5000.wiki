@@ -2,8 +2,8 @@
 
 The main repository will always hold two evergreen branches:
 
-* `master`
 * `develop`
+* `master`
 
 The main branch should be considered `origin/develop` and will be the main branch where the source code of `HEAD` always reflects a state with the latest delivered development changes for the next release. As a developer, you will you be branching and merging from `develop`.
 
