@@ -41,7 +41,7 @@ $ git checkout develop
 $ git merge upstream/develop                          // merges changes into your feature branch
 ```
 
-If the issue does not exist yet, create it on GitHub. Then create the branch locally and then push to your repo on GitHub. A issue branch should always be 'publicly' available and id in the branch name should match the issue id, so that others can see what is being worked on. 
+If the issue does not exist yet, create it on GitHub. Then create the branch locally and push to your repo on GitHub. A issue branch should always be 'publicly' available and the `id` in the branch name should match the `issue id`, so that others can see what is being worked on. 
 
 ```
 $ git checkout -b issue-tbd master                    // creates a local branch for the issue #38
