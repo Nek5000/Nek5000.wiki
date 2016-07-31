@@ -13,7 +13,7 @@ When the source code in the `develop` branch is stable and has been deployed, al
 
 ## Issue Branches
 
-Issue branches are used to aid parallel development between team member and ease tracking of issues. An issue is really anything you want it to be - a bug fix, news functionality or even just more documentation. In fast, some call there "feature" or "topic" branches. 
+Issue branches are used to aid parallel development between team member and ease tracking of issues. An issue is really anything you want it to be - a bug fix, new functionality or even just more documentation. In fact, some call them "feature" or "topic" branches. 
 
 Unlike the main branches, these branches always have a limited life time, since they will be removed eventually. When starting development, the deployment in which this issue will be released may not be known. No matter when the issue branch will be finished, it will always be merged back into the develop branch.
 
