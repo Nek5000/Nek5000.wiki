@@ -37,13 +37,13 @@ During the lifespan of the feature development, the lead should watch the `devel
 * Branch naming convention: `feature-<tbd number>`
 
 #### Working with a feature branch
-Here's the fun part! Go to the Nek5000 repository on github and hit 'Fork'. Now you've got your own version! Go to the page, get the ssh: url from the box at the top and then
+Here's the fun part! Go to the Nek5000 repository on GitHub and hit 'Fork'. Now you've got your own version! Go to the page, get the ssh: url from the box at the top and then
 
 ```
 $ git clone **your ssh/git url**
 ```
 
-to your local machine. You have the code on your local machine now. In your github fork, you need to keep your develop branch clean, by clean I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
+to your local machine. You have the code on your local machine now. In your GitHub fork, you need to keep your develop branch clean, by clean I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A feature branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
@@ -64,4 +64,9 @@ When development on the feature is complete, push the changes to your remote
 $ git push origin feature-id
 ```
 
-Then go github and issue an pull request. 
+Then go GitHub and issue an pull request.
+You can delete a branch on your local filesystem with
+
+```
+$ git branch -D [name_of_your_new_branch]
+```
