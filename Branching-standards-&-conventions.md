@@ -64,7 +64,8 @@ When development on the feature is complete, push the changes to your remote
 $ git push origin feature-id
 ```
 
-Then go GitHub and issue an pull request.
+Then go to GitHub and issue a pull request.
+
 You can delete a branch on your local filesystem with
 
 ```
