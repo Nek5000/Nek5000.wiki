@@ -13,11 +13,11 @@ When the source code in the `develop` branch is stable and has been deployed, al
 
 ## Issue Branches
 
-Issue branches are used to aid parallel development between team member and ease tracking of issues. An issue is really anything you want it to be - a bug fix, new functionality or even just more documentation. In fact, some call them "feature" or "topic" branches. 
+Issue branches are used to aid parallel development between team member and ease tracking of issues. An issue is really anything you want it to be - a bug fix, new functionality or even just more documentation. 
 
 Unlike the main branches, these branches always have a limited life time, since they will be removed eventually. When starting development, the deployment in which this issue will be released may not be known. No matter when the issue branch will be finished, it will always be merged back into the develop branch.
 
-During the lifespan of the issue development, you should watch the `develop` branch (network tool or branch tool in GitHub) to see if there have been commits since the issue was branched. Any and all changes to `origin/develop` should be merged into the issue branch before merging back to `develop`; this can be done at various times during the project or at the end, but time to handle merge conflicts should be accounted for.
+Any and all changes to `origin/develop` should be merged into the issue branch before merging back to `develop`; this can be done at various times during the project or at the end.
 
 * Must branch from: `develop`
 * Must merge back into: `develop`
@@ -40,22 +40,22 @@ $ git checkout develop
 $ git pull origin develop
 ```
 
-If the issue does not exist yet, create it on GitHub. Then create the branch locally and push to your repo on GitHub. A issue branch should always be 'publicly' available and the `id` in the branch name should match the `issue id`, so that others can see what is being worked on. 
+If the issue does not exist yet, create it on GitHub. Then create a branch locally and push it to your fork on GitHub. A issue branch should always be 'publicly' available and the `id` in the branch name should match the `issue id`, so that others can see what is being worked on. 
 
 ```
 $ git checkout -b issue-<id>              
 $ git push fork issue-<id>              
 ```
 
-Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to `origin/develop` should be merged back into your issue branch.
+Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to `origin/develop` should be pulled back into your issue branch.
 
-When development on the issue is complete, push the changes to your remote repo
+When development on the issue is complete, push the changes to your fork.
 
 ```
 $ git push fork issue-<id>
 ```
 
-Then go to GitHub webpage and create a pull request for your changes. If you don't want to mess around with a GUI, use a 3rd-party tool like [git-hub](https://github.com/sociomantic-tsunami/git-hub) providing a command line interface to GitHub. 
+Then go to GitHub webpage and create a pull request for your changes. If you don't want to mess around with a GUI, use a 3rd-party tool like [git-hub](https://github.com/sociomantic-tsunami/git-hub) providing a command line interface to GitHub. Once a pull request is sent, core developers can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. 
 
 Finally to delete the branch, you can use the following commands. 
 
