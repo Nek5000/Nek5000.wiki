@@ -35,7 +35,7 @@ to copy the `fork` on your local machine. Note, in your GitHub fork, you need to
 When starting on an issue, make sure to start with the latest codebase of `origin/develop`. This reduces complications of dealing with out-of-date code and reduces the changes of merge issues. 
 
 ```
-$ git remote add origin https://github.com/Nek5000/Nek5000.git
+$ git remote add origin https://github.com/Nek5000/Nek5000.git // only needed for the 1st time
 $ git checkout develop
 $ git pull origin develop
 ```
