@@ -49,21 +49,19 @@ $ git push fork issue-<id>
 
 Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to `origin/develop` should be pulled back into your issue branch.
 
-When development on the issue is complete, please squash your commits down to a few, or one, discrete change sets. To squash four commits into one, do the following:
-
-```
-$ git rebase -i HEAD~4
-```
-
-In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message.
-
-Then push the changes to your fork.
+When development on the issue is complete, push the changes to your fork.
 
 ```
 $ git push fork issue-<id>
 ```
 
-**Important: **If you've already pushed commits to GitHub, and then squash them locally, you will have to force the push to your branch.
+In order to keep this easy to navigate, we ask you to squash your commits down to a few, or one, discrete change sets. To squash four commits into one, do the following:
+
+```
+$ git rebase -i HEAD~4
+```
+
+In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message. After squashing them locally, you will have to force the push to your fork again to update the history on the remote server.
 
 ```
 $ git push fork issue-<id> --force
