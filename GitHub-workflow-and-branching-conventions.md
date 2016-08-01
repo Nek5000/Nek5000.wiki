@@ -44,8 +44,8 @@ $ git merge upstream/develop
 If the issue does not exist yet, create it on GitHub. Then create the branch locally and push to your repo on GitHub. A issue branch should always be 'publicly' available and the `id` in the branch name should match the `issue id`, so that others can see what is being worked on. 
 
 ```
-$ git checkout -b issue-tbd master               
-$ git push origin issue-tbd              
+$ git checkout -b issue-<id> master               
+$ git push origin issue-<id>              
 ```
 
 Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to the original (upstream) `develop` hould be merged back into your issue branch.
@@ -53,13 +53,14 @@ Now hack along as you normally would until the code is in the state where you're
 When development on the issue is complete, push the changes to your remote repo
 
 ```
-$ git push origin issue-tbd
+$ git push origin issue-<id>
 ```
 
 Then go to GitHub webpage and create a pull request for your changes.
 
-You can delete a branch on your local filesystem with
+Finally to delete the branch, you can use the following commands. 
 
 ```
-$ git branch -D [name_of_your_new_branch]
+$ git branch -d issue-<id>
+$ git push origin :issue-<id> // delete remote branch
 ```
