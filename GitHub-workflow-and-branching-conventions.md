@@ -61,7 +61,7 @@ In order to keep it easy to navigate, we ask you to squash your commits down to 
 $ git rebase -i issue-<id>~4
 ```
 
-In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message. After squashing them locally, you will have to force the push to your fork again to update the history on the remote server.
+In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message. To update your the history on the remote end, force the push to your fork again.
 
 ```
 $ git push fork issue-<id> --force
