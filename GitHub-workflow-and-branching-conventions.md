@@ -69,9 +69,9 @@ $ git push fork issue-<id> --force
 
 Then go to GitHub webpage and create a pull request for your changes. Once a pull request is sent, core developers can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. If you don't want to mess around with a GUI, use a 3rd-party tool like [git-hub](https://github.com/sociomantic-tsunami/git-hub) providing a command line interface to GitHub. 
 
-Finally to delete the branch, you can use the following commands. 
+Finally to delete the branch locally and remote, use the following commands. 
 
 ```
 $ git branch -d issue-<id>
-$ git push fork :issue-<id> // delete remote branch
+$ git push fork :issue-<id> // deletes remote branch
 ```
