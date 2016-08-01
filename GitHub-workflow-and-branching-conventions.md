@@ -61,5 +61,5 @@ Finally to delete the branch, you can use the following commands.
 
 ```
 $ git branch -d issue-<id>
-$ git push origin :issue-<id> // delete remote branch
+$ git push fork :issue-<id> // delete remote branch
 ```
