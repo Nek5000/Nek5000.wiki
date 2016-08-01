@@ -27,7 +27,7 @@ During the lifespan of the issue development, you should watch the `develop` bra
 Go to the Nek5000 repository on GitHub and hit 'Fork'. Now you've got your own version! Go to the page, get the repo url from the box at the top and then
 
 ```
-$ git clone **your ssh/git url**
+$ git -o fork clone **your ssh/git url**
 ```
 
 to copy the repo on your local machine. Note, in your GitHub fork, you need to keep your develop branch clean, by which I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
@@ -35,25 +35,24 @@ to copy the repo on your local machine. Note, in your GitHub fork, you need to k
 When starting on an issue, make sure to start with the latest codebase of the upstream `develop`. This reduces complications of dealing with out-of-date code and reduces the changes of merge issues. 
 
 ```
-$ git remote add upstream https://github.com/Nek5000/Nek5000.git
-$ git fetch upstream
+$ git remote add origin https://github.com/Nek5000/Nek5000.git
 $ git checkout develop
-$ git merge upstream/develop 
+$ git pull origin develop
 ```
 
 If the issue does not exist yet, create it on GitHub. Then create the branch locally and push to your repo on GitHub. A issue branch should always be 'publicly' available and the `id` in the branch name should match the `issue id`, so that others can see what is being worked on. 
 
 ```
-$ git checkout -b issue-<id> master               
-$ git push origin issue-<id>              
+$ git checkout -b issue-<id>              
+$ git push fork issue-<id>              
 ```
 
-Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to the original (upstream) `develop` hould be merged back into your issue branch.
+Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to the original `develop` should be merged back into your issue branch.
 
 When development on the issue is complete, push the changes to your remote repo
 
 ```
-$ git push origin issue-<id>
+$ git push fork issue-<id>
 ```
 
 Then go to GitHub webpage and create a pull request for your changes. If you don't want to mess around with a GUI, use a 3rd-party tool like [git-hub](https://github.com/sociomantic-tsunami/git-hub) providing a command line interface to GitHub. 
