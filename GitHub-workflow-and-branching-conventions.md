@@ -17,7 +17,7 @@ Issue branches are used to aid parallel development between team member and ease
 
 Unlike the main branches, these branches always have a limited life time, since they will be removed eventually. When starting development, the deployment in which this issue will be released may not be known. No matter when the issue branch will be finished, it will always be merged back into the develop branch.
 
-During the lifespan of the issue development, you should watch the `origin/develop` branch (network tool or branch tool in GitHub) to see if there have been commits since the issue was branched. Any and all changes to `origin/develop` should be merged into the issue branch before merging back to `origin/develop`; this can be done at various times during the project or at the end, but time to handle merge conflicts should be accounted for.
+During the lifespan of the issue development, you should watch the `develop` branch (network tool or branch tool in GitHub) to see if there have been commits since the issue was branched. Any and all changes to `origin/develop` should be merged into the issue branch before merging back to `develop`; this can be done at various times during the project or at the end, but time to handle merge conflicts should be accounted for.
 
 * Must branch from: `develop`
 * Must merge back into: `develop`
