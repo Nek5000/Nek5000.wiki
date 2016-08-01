@@ -17,7 +17,7 @@ Issue branches are used to aid parallel development between team member and ease
 
 Unlike the main branches, these branches always have a limited life time, since they will be removed eventually. When starting development, the deployment in which this issue will be released may not be known. No matter when the issue branch will be finished, it will always be merged back into the develop branch.
 
-During the lifespan of the issue development, you should watch the `develop` branch (network tool or branch tool in GitHub) to see if there have been commits since the issue was branched. Any and all changes to `develop` should be merged into the issue branch before merging back to `develop`; this can be done at various times during the project or at the end, but time to handle merge conflicts should be accounted for.
+During the lifespan of the issue development, you should watch the `origin/develop` branch (network tool or branch tool in GitHub) to see if there have been commits since the issue was branched. Any and all changes to `origin/develop` should be merged into the issue branch before merging back to `origin/develop`; this can be done at various times during the project or at the end, but time to handle merge conflicts should be accounted for.
 
 * Must branch from: `develop`
 * Must merge back into: `develop`
@@ -32,7 +32,7 @@ $ git -o fork clone **your ssh/git url**
 
 to copy the repo on your local machine. Note, in your GitHub fork, you need to keep your develop branch clean, by which I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
 
-When starting on an issue, make sure to start with the latest codebase of the upstream `develop`. This reduces complications of dealing with out-of-date code and reduces the changes of merge issues. 
+When starting on an issue, make sure to start with the latest codebase of `origin/develop`. This reduces complications of dealing with out-of-date code and reduces the changes of merge issues. 
 
 ```
 $ git remote add origin https://github.com/Nek5000/Nek5000.git
@@ -47,7 +47,7 @@ $ git checkout -b issue-<id>
 $ git push fork issue-<id>              
 ```
 
-Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to the original `develop` should be merged back into your issue branch.
+Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to `origin/develop` should be merged back into your issue branch.
 
 When development on the issue is complete, push the changes to your remote repo
 
