@@ -49,13 +49,7 @@ $ git push fork issue-<id>
 
 Now hack along as you normally would until the code is in the state where you're happy with it, it performs the task as described and it passes all the tests you've written for it. Periodically, changes made to `origin/develop` should be pulled back into your issue branch.
 
-When development on the issue is complete, push the changes to your fork.
-
-```
-$ git push fork issue-<id>
-```
-
-Please squash your commits down to a few, or one, discrete changesets before submitting a pull request. To squash four commits into one, do the following:
+When development on the issue is complete, please squash your commits down to a few, or one, discrete change sets. To squash four commits into one, do the following:
 
 ```
 $ git rebase -i HEAD~4
@@ -63,13 +57,19 @@ $ git rebase -i HEAD~4
 
 In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message.
 
+Then push the changes to your fork.
+
+```
+$ git push fork issue-<id>
+```
+
 **Important: **If you've already pushed commits to GitHub, and then squash them locally, you will have to force the push to your branch.
 
 ```
 $ git push fork issue-<id> --force
 ```
 
-Then go to GitHub webpage and create a pull request for your changes. If you don't want to mess around with a GUI, use a 3rd-party tool like [git-hub](https://github.com/sociomantic-tsunami/git-hub) providing a command line interface to GitHub. Once a pull request is sent, core developers can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. 
+Then go to GitHub webpage and create a pull request for your changes. Once a pull request is sent, core developers can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. If you don't want to mess around with a GUI, use a 3rd-party tool like [git-hub](https://github.com/sociomantic-tsunami/git-hub) providing a command line interface to GitHub. 
 
 Finally to delete the branch, you can use the following commands. 
 
