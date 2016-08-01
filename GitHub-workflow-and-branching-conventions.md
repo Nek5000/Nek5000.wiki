@@ -24,13 +24,13 @@ During the lifespan of the issue development, you should watch the `develop` bra
 * Naming convention: `issue-<id>`
 
 #### Working with a issue branch
-Go to the Nek5000 repository on GitHub and hit 'Fork'. Now you've got your own version! Go to the page, get the ssh: url from the box at the top and then
+Go to the Nek5000 repository on GitHub and hit 'Fork'. Now you've got your own version! Go to the page, get the repo url from the box at the top and then
 
 ```
 $ git clone **your ssh/git url**
 ```
 
-to get the code on your local machine. Note, in your GitHub fork, you need to keep your develop branch clean, by which I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
+to copy the repo on your local machine. Note, in your GitHub fork, you need to keep your develop branch clean, by which I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your develop branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
 
 When starting on an issue, make sure to start with the latest codebase of the upstream `develop`. This reduces complications of dealing with out-of-date code and reduces the changes of merge issues. 
 
