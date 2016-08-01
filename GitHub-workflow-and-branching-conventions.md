@@ -55,10 +55,10 @@ When development on the issue is complete, push the changes to your fork.
 $ git push fork issue-<id>
 ```
 
-In order to keep this easy to navigate, we ask you to squash your commits down to a few, or one, discrete change sets. To squash four commits into one, do the following:
+In order to keep this easy to navigate, we ask you to squash your commits down to a few, or one, discrete change sets. To squash e.g. four commits into one, do the following:
 
 ```
-$ git rebase -i HEAD~4
+$ git rebase -i issue-<id>~4
 ```
 
 In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message. After squashing them locally, you will have to force the push to your fork again to update the history on the remote server.
