@@ -56,7 +56,7 @@ When development on the issue is complete, push the changes to your remote repo
 $ git push origin issue-<id>
 ```
 
-Then go to GitHub webpage and create a pull request for your changes.
+Then go to GitHub webpage and create a pull request for your changes. If you don't want to mess around with a GUI, use a 3rd-party tool like [git-hub](https://github.com/sociomantic-tsunami/git-hub) providing a command line interface to GitHub. 
 
 Finally to delete the branch, you can use the following commands. 
 
