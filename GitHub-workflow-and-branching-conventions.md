@@ -27,7 +27,7 @@ Any and all changes to `origin/develop` should be merged into the issue branch b
 Go to the Nek5000 repository on GitHub and hit 'Fork' (only needed once). Now you've got your own version! Get the url of your fork from the box at the top and then
 
 ```
-$ git -o fork clone **your ssh/git url**
+$ git clone -o fork **your ssh/git url**
 ```
 
 to copy the `fork` on your local machine. Note, in your GitHub fork, you need to keep your develop branch clean, by which I mean without any changes, like that you can create at any time a branch from your develop. Each time, that you want to commit an issue, you need to create a branch for it, which will be a copy of your `fork/develop` branch. When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
