@@ -72,6 +72,6 @@ Then go to GitHub webpage and create a pull request for your changes. Once a pul
 If your pull request is closed, delete the branch locally and on the remote side. 
 
 ```
-$ git branch -d issue-<id>
+$ git branch -D issue-<id>
 $ git push fork :issue-<id> // deletes remote branch
 ```
